@@ -17,8 +17,8 @@ class Cashier {
         double bill=0;
         for(int i=0; i<product.length; i++){
             int id=product[i];
-            int cost=amount[i];
-            bill+=mp.get(id)*cost;
+            int quantity=amount[i];
+            bill+=mp.get(id)*quantity;
 
         }
         if(count==n){
