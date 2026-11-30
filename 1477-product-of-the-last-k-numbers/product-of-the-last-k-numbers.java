@@ -12,7 +12,7 @@ class ProductOfNumbers {
     public int getProduct(int k) {
         int product=1;
         int n=li.size();
-        for(int i=n-k; i<n; i++ ){
+        for(int i=n-1; i>=n-k; i-- ){
             product*=li.get(i);
 
         }
