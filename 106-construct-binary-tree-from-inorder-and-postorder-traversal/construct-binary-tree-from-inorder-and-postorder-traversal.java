@@ -35,7 +35,10 @@ class Solution {
         }
         int cnt=r-inlo;
        root.left = build(polo, polo + cnt - 1,inlo, r - 1,postorder, inorder);
-            root.right = build( polo + cnt, poeh - 1,r + 1, inh,postorder, inorder);
+            root.right = build( polo + cnt, poeh - 1,
+        r + 1, inh,
+        postorder, inorder
+    );
          return root;
      }
     
