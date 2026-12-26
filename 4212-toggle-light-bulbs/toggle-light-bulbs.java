@@ -1,17 +1,17 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        Collections.sort(bulbs);
-        List<Integer> ans=new ArrayList<>();
-        HashMap<Integer, Integer> mp=new HashMap<>();
+        Set<Integer> set=new HashSet<>();
         for(int num:bulbs){
-            mp.put(num, mp.getOrDefault(num , 0) + 1 );
+             if(set.contains(num)){
+                set.remove(num);
+             }
+             else{
+                set.add(num);
+             }
         }
-       for (int key : mp.keySet()) {
-            if (mp.get(key) % 2 != 0) {
-                ans.add(key);
-            }
-        }
+        List<Integer> ans=new ArrayList<>(set);
         Collections.sort(ans);
+
         return ans;
     }
 }
